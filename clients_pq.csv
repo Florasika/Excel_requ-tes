@@ -1,0 +1,10 @@
+id_client,nom,ville,region,segment
+C003,Dupont SA,Paris,Île-de-France,B2B
+C007,Martin & Co,Lyon,Auvergne-Rhône-Alpes,B2B
+C008,TechStart,Marseille,PACA,PME
+C012,Innovation Lab,Paris,Île-de-France,B2B
+C015,DataCorp,Bordeaux,Nouvelle-Aquitaine,B2C
+C019,NovaTech,Strasbourg,Grand Est,PME
+C022,Digital Hub,Nantes,Pays de la Loire,B2C
+C025,SmartSol,Toulouse,Occitanie,PME
+C031,WebAgency,Lille,Hauts-de-France,B2C

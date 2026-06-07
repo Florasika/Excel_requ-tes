@@ -1,0 +1,6 @@
+id_produit,nom_produit,categorie,fournisseur,cout_achat
+P001,Smartphone X,Mobile,MobilePlus,320
+P002,Tablette Air,Informatique,TechSupply,210
+P003,Laptop Pro,Informatique,TechSupply,580
+P004,Montre Smart,Wearable,WearTech,130
+P005,Écouteurs BT,Audio,SoundCorp,45
